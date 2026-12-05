@@ -65,6 +65,9 @@ body {
 
 h1, h2, h3, p { margin: 0; }
 p { text-wrap: pretty; }
+/* Keeps a number with its word. A no-break space (&nbsp;) would do the same,
+   but Charter on macOS draws it twice as wide as a normal space. */
+.nowrap { white-space: nowrap; }
 
 a {
   color: var(--link);
@@ -255,19 +258,19 @@ h3 {
       <article class="entry">
         <p class="when">2020–now</p>
         <h3><a href="https://mirror.tsue.net/">mirror.tsue.net</a></h3>
-        <p>I’ve run this public mirror and BitTorrent seed since March&nbsp;2020, and it has served more than 500&nbsp;TiB. It carries AlmaLinux, Fedora, Debian, Ubuntu, Linux Mint, Arch, CachyOS, and Proxmox VE. The scripts that help me run it, in <a href="https://github.com/jimbair/mirror">jimbair/mirror</a>, are Bash and standard-library Python, with a unit-test suite that runs in GitHub Actions on Ubuntu and AlmaLinux.</p>
+        <p>I’ve run this public mirror and BitTorrent seed since <span class="nowrap">March 2020</span>, and it has served more than <span class="nowrap">500 TiB</span>. It carries AlmaLinux, Fedora, Debian, Ubuntu, Linux Mint, Arch, CachyOS, and Proxmox VE. The scripts that help me run it, in <a href="https://github.com/jimbair/mirror">jimbair/mirror</a>, are Bash and standard-library Python, with a unit-test suite that runs in GitHub Actions on Ubuntu and AlmaLinux.</p>
       </article>
 
       <article class="entry">
         <p class="when">2026–now</p>
         <h3><a href="https://github.com/jimbair/tarpm-tag-runner">tarpm-tag-runner</a></h3>
-        <p>A script that fetches every build in a Koji tag and round-trips each RPM through tarpm, an RPM create and extract tool packaged in Fedora: unpack, repack, unpack again, and compare. The first full run covered about 20,000 Fedora&nbsp;44 builds.</p>
+        <p>A script that fetches every build in a Koji tag and round-trips each RPM through tarpm, an RPM create and extract tool packaged in Fedora: unpack, repack, unpack again, and compare. The first full run covered about 20,000 <span class="nowrap">Fedora 44</span> builds.</p>
       </article>
 
       <article class="entry">
         <p class="when">2022–2023</p>
         <h3><a href="https://github.com/rpminspect/rpminspect-tag-runner">rpminspect-tag-runner</a></h3>
-        <p>Scripts that run rpminspect against every package in a Koji tag. I wrote them at Red Hat to help stabilize rpminspect for RHEL&nbsp;9 and CentOS Stream&nbsp;9; they now live, archived, in the rpminspect project.</p>
+        <p>Scripts that run rpminspect against every package in a Koji tag. I wrote them at Red Hat to help stabilize rpminspect for <span class="nowrap">RHEL 9</span> and CentOS <span class="nowrap">Stream 9</span>; they now live, archived, in the rpminspect project.</p>
       </article>
     </section>
 
