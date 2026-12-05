@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- No JavaScript (the ld+json block below is data for search engines). The only outside request is the About me photo, from Libravatar. To add an image hosted elsewhere, add its origin to img-src. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data: https://seccdn.libravatar.org; base-uri 'none'; form-action 'none'">
+<title>Jim Bair, Linux infrastructure engineer</title>
+<meta name="description" content="Linux infrastructure engineer: CI and release automation at Red Hat, bare-metal provisioning at Rackspace and ServerBeach, and a public Linux mirror.">
+<link rel="canonical" href="https://jimbair.com/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161a1f" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://jimbair.com/">
+<meta property="og:title" content="Jim Bair">
+<meta property="og:description" content="Linux infrastructure engineer: CI and release automation at Red Hat, bare-metal provisioning at Rackspace and ServerBeach, and a public Linux mirror.">
+<meta property="profile:first_name" content="Jim">
+<meta property="profile:last_name" content="Bair">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a2230'/%3E%3Cg fill='%23e3e7ec'%3E%3Crect x='6' y='7' width='20' height='4.5' rx='1'/%3E%3Crect x='6' y='13.75' width='20' height='4.5' rx='1'/%3E%3Crect x='6' y='20.5' width='20' height='4.5' rx='1'/%3E%3C/g%3E%3Cg fill='%2300a3ad'%3E%3Ccircle cx='22.5' cy='9.25' r='1.25'/%3E%3Ccircle cx='22.5' cy='16' r='1.25'/%3E%3Ccircle cx='22.5' cy='22.75' r='1.25'/%3E%3C/g%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Person", "name": "Jim Bair", "alternateName": "James Bair", "url": "https://jimbair.com/", "sameAs": ["https://github.com/jimbair", "https://www.linkedin.com/in/jimbair/"]}
+</script>
+<style>
+:root {
+  --paper: #ffffff;
+  --ink: #1a2230;
+  --muted: #586271;
+  --link: #00707a;
+  --link-line: #4a9fa6;
+  --focus-tint: rgb(0 112 122 / 0.13);
+  --select: #c9ecef;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #161a1f;
+    --ink: #e3e7ec;
+    --muted: #9fa9b5;
+    --link: #74d1d8;
+    --link-line: #2f6f75;
+    --focus-tint: rgb(116 209 216 / 0.16);
+    --select: #24484c;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Charter, "Bitstream Charter", "Charis SIL", "Sitka Text", Cambria, "Noto Serif", serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  font-kerning: normal;
+}
+
+::selection { background: var(--select); }
+
+h1, h2, h3, p { margin: 0; }
+p { text-wrap: pretty; }
+
+a {
+  color: var(--link);
+  text-decoration-line: underline;
+  text-decoration-color: var(--link-line);
+  text-decoration-thickness: 0.075em;
+  text-underline-offset: 0.2em;
+}
+a:hover { text-decoration-color: currentColor; }
+/* A heavy underline and a see-through tint rather than an outline ring,
+   which would cut through the neighboring lines when a link wraps. The
+   transparent outline still shows in Windows high-contrast mode. */
+a:focus-visible {
+  outline: 2px solid transparent;
+  background: var(--focus-tint);
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 0.16em;
+  border-radius: 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.page {
+  width: min(100% - 2.5rem, 35rem);
+  margin: 0 auto;
+  padding: clamp(3rem, 12vh, 7.5rem) 0 5rem;
+}
+
+h1 {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.lede {
+  margin-top: 1rem;
+  font-size: clamp(1.5rem, 1.1rem + 1.7vw, 2.125rem);
+  line-height: 1.28;
+  text-wrap: balance;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+section { margin-top: 3.75rem; }
+
+h2 {
+  font-size: 1.375rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.entry { position: relative; margin-top: 1.75rem; }
+h2 + .entry { margin-top: 1.25rem; }
+
+h3 {
+  font-size: 1em;
+  font-weight: 700;
+  line-height: inherit;
+}
+
+.when {
+  color: var(--muted);
+  font-size: 0.9375em;
+  font-variant-numeric: tabular-nums;
+}
+
+.role {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.entry p + p { margin-top: 0.6rem; }
+
+.note {
+  margin-top: 1.75rem;
+  color: var(--muted);
+}
+
+.about-body { position: relative; margin-top: 1.25rem; }
+.about-body p + p { margin-top: 0.75rem; }
+
+.portrait {
+  display: block;
+  width: 9rem;
+  height: auto;
+  margin-bottom: 1rem;
+  border-radius: 0.375rem;
+  /* If Libravatar can't be reached, the alt text shows small and quiet. */
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.3;
+}
+
+@media screen and (min-width: 52rem) {
+  body { font-size: 1.125rem; }
+
+  /* Center the date gutter and text column together. */
+  .page { margin-left: max(10rem, calc(50% - 13.25rem)); }
+
+  .when {
+    position: absolute;
+    top: 0;
+    left: -8.5rem;
+    width: 7rem;
+    text-align: right;
+    font-size: 1em;
+  }
+
+  /* The photo hangs in the same left margin as the dates. */
+  .portrait {
+    position: absolute;
+    top: 0.3rem;
+    left: -10.5rem;
+    margin: 0;
+  }
+}
+
+@media print {
+  :root {
+    --paper: #ffffff;
+    --ink: #000000;
+    --muted: #3d3d3d;
+    --link: #000000;
+    --link-line: #9a9a9a;
+  }
+  body { font-size: 11pt; }
+  .page { width: auto; margin: 0; padding: 0; }
+  .lede { font-size: 18pt; }
+  h2 { break-after: avoid; }
+  .entry { break-inside: avoid; }
+  .about-body { display: flow-root; }
+  .portrait { float: left; width: 1in; margin: 0.2rem 1rem 0.4rem 0; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Jim Bair</h1>
+    <p class="lede">I’ve spent my career getting Linux onto servers, testing it before it ships, and <a href="https://mirror.tsue.net/">serving it to anyone who wants a copy</a>.</p>
+    <ul class="links">
+      <li><a href="mailto:james.d.bair@gmail.com" rel="me">Email</a></li>
+      <li><a href="https://github.com/jimbair" rel="me">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/jimbair/" rel="me">LinkedIn</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section aria-labelledby="work">
+      <h2 id="work">Work</h2>
+
+      <article class="entry">
+        <p class="when">2019–now</p>
+        <h3>Red Hat</h3>
+        <p class="role">Senior Software Engineer</p>
+        <p>Since 2022 I’ve been on the In-Vehicle OS team, working on the back end, web UI, and OpenShift deployment of a continuous-certification tool that checks certification status as new builds land.</p>
+        <p>Before that, on the Operating System CI team, I helped run and maintain our Jenkins-on-OpenShift CI, which tested every RHEL build update. I also built the automation that created RHEL errata once builds passed gating.</p>
+      </article>
+
+      <article class="entry">
+        <p class="when">2010–2019</p>
+        <h3>Rackspace</h3>
+        <p class="role">DevOps Engineer III, Linux Implementation Engineer IV, Linux Systems Administrator II</p>
+        <p>I helped maintain and update the iPXE system that installed RHEL, Ubuntu, ESXi, and Windows Server on Rackspace’s dedicated servers, thousands a week. I also helped open-source <a href="https://github.com/jr0d/press">Press</a>, Rackspace’s OS installer.</p>
+        <p>Earlier I was a technical lead across teams for Rackspace’s newest and most complex customers and served on the Linux Tech Council.</p>
+      </article>
+
+      <article class="entry">
+        <p class="when">2007–2010</p>
+        <h3>ServerBeach / Peer 1 Network</h3>
+        <p class="role">Product Engineer, QA and Implementations Engineer, Data Center Operations Technician</p>
+        <p>I started on the data center floor building and racking servers, moved on to qualifying hardware and software builds, and then helped maintain the kickstart and PXE framework that provisioned thousands of servers a week, on a 24/7 on-call rotation.</p>
+      </article>
+
+      <p class="note">Red Hat Certified Engineer (RHCE) and VMware Certified Professional (VCP410), both earned in 2010.</p>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+
+      <article class="entry">
+        <p class="when">2020–now</p>
+        <h3><a href="https://mirror.tsue.net/">mirror.tsue.net</a></h3>
+        <p>I’ve run this public mirror and BitTorrent seed since March&nbsp;2020, and it has served more than 500&nbsp;TiB. It carries AlmaLinux, Fedora, Debian, Ubuntu, Linux Mint, Arch, CachyOS, and Proxmox VE. The scripts that help me run it, in <a href="https://github.com/jimbair/mirror">jimbair/mirror</a>, are Bash and standard-library Python, with a unit-test suite that runs in GitHub Actions on Ubuntu and AlmaLinux.</p>
+      </article>
+
+      <article class="entry">
+        <p class="when">2026–now</p>
+        <h3><a href="https://github.com/jimbair/tarpm-tag-runner">tarpm-tag-runner</a></h3>
+        <p>A script that fetches every build in a Koji tag and round-trips each RPM through tarpm, an RPM create and extract tool packaged in Fedora: unpack, repack, unpack again, and compare. The first full run covered about 20,000 Fedora&nbsp;44 builds.</p>
+      </article>
+
+      <article class="entry">
+        <p class="when">2022–2023</p>
+        <h3><a href="https://github.com/rpminspect/rpminspect-tag-runner">rpminspect-tag-runner</a></h3>
+        <p>Scripts that run rpminspect against every package in a Koji tag. I wrote them at Red Hat to help stabilize rpminspect for RHEL&nbsp;9 and CentOS Stream&nbsp;9; they now live, archived, in the rpminspect project.</p>
+      </article>
+    </section>
+
+    <section class="about" aria-labelledby="about">
+      <h2 id="about">About me</h2>
+      <div class="about-body">
+      <img class="portrait" src="https://seccdn.libravatar.org/avatar/18879ca9685f42ffdc33d6fe24fac13895efb64dd45abfe845f6a0c05876e818?s=432&amp;d=404" width="432" height="432" decoding="async" alt="Barbara and me on a bike ride, smiling in helmets and sunglasses">
+      <p>I grew up in Greenville, a small town in western Pennsylvania. Before tech I worked at Shop ’n Save and Ponderosa in nearby Hermitage and then in marketing with my father, writing ads, believe it or not. In January 2007 I moved to Texas for my first full-time tech job at ServerBeach.</p>
+      <p>My wife, Barbara, and I live in Castle Hills, a small city surrounded by San Antonio, with our three rescue pugs: Minnie, Statler, and Waldorf. We hike and ride bikes when the Texas heat allows, and when we travel, we go looking for local food, breweries, and art.</p>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>
