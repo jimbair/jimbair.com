@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- No JavaScript (the ld+json block below is data for search engines). The only outside request is the About me photo, from Libravatar. To add an image hosted elsewhere, add its origin to img-src. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data: https://seccdn.libravatar.org; base-uri 'none'; form-action 'none'">
+<!-- No JavaScript (the ld+json block below is data for search engines) and no outside requests: the About me photo is served from this repo. To add an image hosted elsewhere, add its origin to img-src. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <title>Jim Bair</title>
 <meta name="description" content="Linux nerd who does computer things">
 <link rel="canonical" href="https://jimbair.com/">
@@ -15,6 +15,10 @@
 <meta property="og:url" content="https://jimbair.com/">
 <meta property="og:title" content="Jim Bair">
 <meta property="og:description" content="Linux nerd who does computer things">
+<meta property="og:image" content="https://jimbair.com/jim-and-barbara.jpg">
+<meta property="og:image:width" content="460">
+<meta property="og:image:height" content="460">
+<meta property="og:image:alt" content="Barbara and me on a bike ride, smiling in helmets and sunglasses">
 <meta property="profile:first_name" content="Jim">
 <meta property="profile:last_name" content="Bair">
 <meta name="twitter:card" content="summary">
@@ -162,7 +166,7 @@ h3 {
   height: auto;
   margin-bottom: 1rem;
   border-radius: 0.375rem;
-  /* If Libravatar can't be reached, the alt text shows small and quiet. */
+  /* If the photo can't load, the alt text shows small and quiet. */
   color: var(--muted);
   font-size: 0.8125rem;
   line-height: 1.3;
@@ -277,7 +281,7 @@ h3 {
     <section class="about" aria-labelledby="about">
       <h2 id="about">About me</h2>
       <div class="about-body">
-      <img class="portrait" src="https://seccdn.libravatar.org/avatar/18879ca9685f42ffdc33d6fe24fac13895efb64dd45abfe845f6a0c05876e818?s=432&amp;d=404" width="432" height="432" decoding="async" alt="Barbara and me on a bike ride, smiling in helmets and sunglasses">
+      <img class="portrait" src="jim-and-barbara.jpg" width="460" height="460" decoding="async" alt="Barbara and me on a bike ride, smiling in helmets and sunglasses">
       <p>I grew up in Greenville, a small town in western PA. Before tech I worked at Shop ’n Save and Ponderosa in nearby Hermitage and then in marketing with my father, writing ads, believe it or not. In January 2007 I moved to Texas for my first full-time tech job at ServerBeach.</p>
       <p>I live in Castle Hills, a small city surrounded by San Antonio, with my beautiful wife Barbara and our three rescue pugs: Minnie, Statler, and Waldorf. We hike and ride bikes when the Texas heat allows, and when we travel, we go looking for local coffee, food, breweries, and art.</p>
       </div>
