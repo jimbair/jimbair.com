@@ -264,13 +264,13 @@ h3 {
       <article class="entry">
         <p class="when">2026–now</p>
         <h3><a href="https://github.com/jimbair/tarpm-tag-runner">tarpm-tag-runner</a></h3>
-        <p>I wrote this script at Red Hat, with help from several AI models, to test tarpm, an RPM create and extract tool packaged in Fedora. It fetches every build in a Fedora or CentOS Stream Koji tag and round-trips each RPM through tarpm: unpack, repack, unpack again, and compare. The first full run covered about 20,000 <span class="nowrap">Fedora 44</span> builds.</p>
+        <p>Like rpminspect-tag-runner below, this script tests tarpm, an RPM create and extract tool packaged in Fedora, against every build in a Fedora or CentOS Stream Koji tag. I wrote it at Red Hat with help from several AI models. It round-trips each RPM through tarpm: unpack, repack, unpack again, and compare. The first full run covered about 20,000 <span class="nowrap">Fedora 44</span> builds.</p>
       </article>
 
       <article class="entry">
         <p class="when">2022–2023</p>
         <h3><a href="https://github.com/rpminspect/rpminspect-tag-runner">rpminspect-tag-runner</a></h3>
-        <p>I wrote these scripts at Red Hat to help stabilize rpminspect for <span class="nowrap">RHEL 9</span> and CentOS <span class="nowrap">Stream 9</span>. They run rpminspect against every package in a Koji tag and now live, archived, in the rpminspect project.</p>
+        <p>I wrote these scripts at Red Hat to help stabilize rpminspect for <span class="nowrap">RHEL 9</span> and CentOS <span class="nowrap">Stream 9</span>. The tool, also packaged in Fedora, checks the RPMs from a build for policy compliance and correctness, and compares them with an earlier build to report what changed. The scripts run two tests on every package in a Koji tag: an inspection of its latest build and, when the tag holds an earlier one, a comparison between the two. They now live, archived, in the rpminspect project.</p>
       </article>
     </section>
 
