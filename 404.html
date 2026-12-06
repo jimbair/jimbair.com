@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- GitHub Pages serves this page, with a 404 status, at any address on the site that doesn't exist. It can show up at any path, so links here start with "/". -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Page not found · Jim Bair</title>
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161a1f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a2230'/%3E%3Cg fill='%23e3e7ec'%3E%3Crect x='6' y='7' width='20' height='4.5' rx='1'/%3E%3Crect x='6' y='13.75' width='20' height='4.5' rx='1'/%3E%3Crect x='6' y='20.5' width='20' height='4.5' rx='1'/%3E%3C/g%3E%3Cg fill='%2300a3ad'%3E%3Ccircle cx='22.5' cy='9.25' r='1.25'/%3E%3Ccircle cx='22.5' cy='16' r='1.25'/%3E%3Ccircle cx='22.5' cy='22.75' r='1.25'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+/* These rules are copied from index.html; keep the two in step. */
+:root {
+  --paper: #ffffff;
+  --ink: #1a2230;
+  --link: #00707a;
+  --link-line: #4a9fa6;
+  --focus-tint: rgb(0 112 122 / 0.13);
+  --select: #c9ecef;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #161a1f;
+    --ink: #e3e7ec;
+    --link: #74d1d8;
+    --link-line: #2f6f75;
+    --focus-tint: rgb(116 209 216 / 0.16);
+    --select: #24484c;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Charter, "Bitstream Charter", "Charis SIL", "Sitka Text", Cambria, "Noto Serif", serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  font-kerning: normal;
+}
+
+::selection { background: var(--select); }
+
+h1, p { margin: 0; }
+
+a {
+  color: var(--link);
+  text-decoration-line: underline;
+  text-decoration-color: var(--link-line);
+  text-decoration-thickness: 0.075em;
+  text-underline-offset: 0.2em;
+}
+a:hover { text-decoration-color: currentColor; }
+a:focus-visible {
+  outline: 2px solid transparent;
+  background: var(--focus-tint);
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 0.16em;
+  border-radius: 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.page {
+  width: min(100% - 2.5rem, 35rem);
+  margin: 0 auto;
+  padding: clamp(3rem, 12vh, 7.5rem) 0 5rem;
+}
+
+h1 {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.lede {
+  margin-top: 1rem;
+  font-size: clamp(1.5rem, 1.1rem + 1.7vw, 2.125rem);
+  line-height: 1.28;
+  text-wrap: balance;
+}
+
+.home { margin-top: 1.5rem; }
+
+@media screen and (min-width: 52rem) {
+  body { font-size: 1.125rem; }
+
+  /* Line up with the home page's text column. */
+  .page { margin-left: max(10rem, calc(50% - 13.25rem)); }
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Jim Bair</h1>
+  <p class="lede">There’s no L in Bair, and there’s no page here either.</p>
+  <p class="home"><a href="/">Go to the home page</a></p>
+</main>
+</body>
+</html>
