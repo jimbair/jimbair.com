@@ -157,7 +157,7 @@ h3 {
   color: var(--muted);
 }
 
-.about-body { position: relative; margin-top: 1.25rem; }
+.about-body { margin-top: 1.25rem; }
 .about-body p + p { margin-top: 0.75rem; }
 
 .portrait {
@@ -187,7 +187,8 @@ h3 {
     font-size: 1em;
   }
 
-  /* The photo hangs in the same left margin as the dates. */
+  /* The photo hangs in the same left margin as the dates, beside the name. */
+  header { position: relative; }
   .portrait {
     position: absolute;
     top: 0.3rem;
@@ -209,7 +210,7 @@ h3 {
   .lede { font-size: 18pt; }
   h2 { break-after: avoid; }
   .entry { break-inside: avoid; }
-  .about-body { display: flow-root; }
+  header { display: flow-root; }
   .portrait { float: left; width: 1in; margin: 0.2rem 1rem 0.4rem 0; }
 }
 </style>
@@ -217,6 +218,7 @@ h3 {
 <body>
 <div class="page">
   <header>
+    <img class="portrait" src="jim-and-barbara.jpg" width="460" height="460" decoding="async" alt="Barbara and me on a bike ride, smiling in helmets and sunglasses">
     <h1>Jim Bair</h1>
     <p class="lede">I’ve spent my career getting Linux onto servers, testing it before it ships, and <a href="https://mirror.tsue.net/">serving it to anyone who wants a copy</a>.</p>
     <ul class="links">
@@ -282,7 +284,6 @@ h3 {
     <section class="about" aria-labelledby="about">
       <h2 id="about">About me</h2>
       <div class="about-body">
-      <img class="portrait" src="jim-and-barbara.jpg" width="460" height="460" decoding="async" alt="Barbara and me on a bike ride, smiling in helmets and sunglasses">
       <p>I grew up in <a href="https://en.wikipedia.org/wiki/Greenville,_Pennsylvania">Greenville</a>, a small town in western PA. Before tech I worked at Shop ’n Save and Ponderosa in nearby Hermitage and then in marketing with my father, writing ads, believe it or not. In January 2007 I moved to Texas for my first full-time tech job at ServerBeach.</p>
       <p>I live in <a href="https://en.wikipedia.org/wiki/Castle_Hills,_Texas">Castle Hills</a>, a small city surrounded by San Antonio, with my beautiful wife Barbara and our three rescue pugs: Minnie, Statler, and Waldorf. We hike and ride bikes when the Texas heat allows, and when we travel, we go looking for local coffee, food, breweries, and art.</p>
       <p>You can also find me on <a href="https://www.facebook.com/jamesdbair" rel="me">Facebook</a>.</p>
